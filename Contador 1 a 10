@@ -1,0 +1,4 @@
+// Contador de 1 a 10 usando o loop 'for'
+for (let i = 1; i <= 10; i++) {
+    console.log(i); // Exibe o valor de i no console
+}
